@@ -1,0 +1,615 @@
+{
+  "info": {
+    "name": "ProyectoTaller",
+    "description": "API para apoyar comunidades de Guatemala",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000/api"
+    }
+  ],
+  "item": [
+    {
+      "name": "Departamentos",
+      "item": [
+        {
+          "name": "Listar Departamentos",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/departamentos"
+          }
+        },
+        {
+          "name": "Obtener Departamentos por ID",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/departamentos/1"
+          }
+        },
+        {
+          "name": "Crear Departamentos",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Guatemala\",\n  \"codigo\": \"GT-01\"\n}"
+            },
+            "url": "{{baseUrl}}/departamentos"
+          }
+        },
+        {
+          "name": "Actualizar Departamentos",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Guatemala\",\n  \"codigo\": \"GT-01\"\n}"
+            },
+            "url": "{{baseUrl}}/departamentos/1"
+          }
+        },
+        {
+          "name": "Eliminar Departamentos",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/departamentos/1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Municipios",
+      "item": [
+        {
+          "name": "Listar Municipios",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/municipios"
+          }
+        },
+        {
+          "name": "Obtener Municipios por ID",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/municipios/1"
+          }
+        },
+        {
+          "name": "Crear Municipios",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Mixco\",\n  \"departamento_id\": 1\n}"
+            },
+            "url": "{{baseUrl}}/municipios"
+          }
+        },
+        {
+          "name": "Actualizar Municipios",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Mixco\",\n  \"departamento_id\": 1\n}"
+            },
+            "url": "{{baseUrl}}/municipios/1"
+          }
+        },
+        {
+          "name": "Eliminar Municipios",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/municipios/1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Usuarios",
+      "item": [
+        {
+          "name": "Listar Usuarios",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/usuarios"
+          }
+        },
+        {
+          "name": "Obtener Usuarios por ID",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/usuarios/1"
+          }
+        },
+        {
+          "name": "Crear Usuarios",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Juan Perez\",\n  \"email\": \"juan@example.com\",\n  \"password\": \"123456\",\n  \"municipio_id\": 1,\n  \"rol\": \"ciudadano\"\n}"
+            },
+            "url": "{{baseUrl}}/usuarios"
+          }
+        },
+        {
+          "name": "Actualizar Usuarios",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Juan Perez\",\n  \"email\": \"juan@example.com\",\n  \"password\": \"123456\",\n  \"municipio_id\": 1,\n  \"rol\": \"ciudadano\"\n}"
+            },
+            "url": "{{baseUrl}}/usuarios/1"
+          }
+        },
+        {
+          "name": "Eliminar Usuarios",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/usuarios/1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "CategoriasReporte",
+      "item": [
+        {
+          "name": "Listar CategoriasReporte",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/categorias-reporte"
+          }
+        },
+        {
+          "name": "Obtener CategoriasReporte por ID",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/categorias-reporte/1"
+          }
+        },
+        {
+          "name": "Crear CategoriasReporte",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Infraestructura\",\n  \"descripcion\": \"Danos en calles y puentes\"\n}"
+            },
+            "url": "{{baseUrl}}/categorias-reporte"
+          }
+        },
+        {
+          "name": "Actualizar CategoriasReporte",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Infraestructura\",\n  \"descripcion\": \"Danos en calles y puentes\"\n}"
+            },
+            "url": "{{baseUrl}}/categorias-reporte/1"
+          }
+        },
+        {
+          "name": "Eliminar CategoriasReporte",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/categorias-reporte/1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Reportes",
+      "item": [
+        {
+          "name": "Listar Reportes",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/reportes"
+          }
+        },
+        {
+          "name": "Obtener Reportes por ID",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/reportes/1"
+          }
+        },
+        {
+          "name": "Crear Reportes",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"titulo\": \"Bache en calle principal\",\n  \"descripcion\": \"Bache grande y peligroso\",\n  \"estado\": \"pendiente\",\n  \"usuario_id\": 1,\n  \"categoria_id\": 1,\n  \"municipio_id\": 1\n}"
+            },
+            "url": "{{baseUrl}}/reportes"
+          }
+        },
+        {
+          "name": "Actualizar Reportes",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"titulo\": \"Bache en calle principal\",\n  \"descripcion\": \"Bache grande y peligroso\",\n  \"estado\": \"pendiente\",\n  \"usuario_id\": 1,\n  \"categoria_id\": 1,\n  \"municipio_id\": 1\n}"
+            },
+            "url": "{{baseUrl}}/reportes/1"
+          }
+        },
+        {
+          "name": "Eliminar Reportes",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/reportes/1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Comentarios",
+      "item": [
+        {
+          "name": "Listar Comentarios",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/comentarios"
+          }
+        },
+        {
+          "name": "Obtener Comentarios por ID",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/comentarios/1"
+          }
+        },
+        {
+          "name": "Crear Comentarios",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"contenido\": \"Confirmo el problema\",\n  \"reporte_id\": 1,\n  \"usuario_id\": 1\n}"
+            },
+            "url": "{{baseUrl}}/comentarios"
+          }
+        },
+        {
+          "name": "Actualizar Comentarios",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"contenido\": \"Confirmo el problema\",\n  \"reporte_id\": 1,\n  \"usuario_id\": 1\n}"
+            },
+            "url": "{{baseUrl}}/comentarios/1"
+          }
+        },
+        {
+          "name": "Eliminar Comentarios",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/comentarios/1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Eventos",
+      "item": [
+        {
+          "name": "Listar Eventos",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/eventos"
+          }
+        },
+        {
+          "name": "Obtener Eventos por ID",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/eventos/1"
+          }
+        },
+        {
+          "name": "Crear Eventos",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Jornada de limpieza\",\n  \"descripcion\": \"Limpieza comunitaria\",\n  \"fecha\": \"2026-08-15T09:00:00\",\n  \"municipio_id\": 1\n}"
+            },
+            "url": "{{baseUrl}}/eventos"
+          }
+        },
+        {
+          "name": "Actualizar Eventos",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Jornada de limpieza\",\n  \"descripcion\": \"Limpieza comunitaria\",\n  \"fecha\": \"2026-08-15T09:00:00\",\n  \"municipio_id\": 1\n}"
+            },
+            "url": "{{baseUrl}}/eventos/1"
+          }
+        },
+        {
+          "name": "Eliminar Eventos",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/eventos/1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Voluntarios",
+      "item": [
+        {
+          "name": "Listar Voluntarios",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/voluntarios"
+          }
+        },
+        {
+          "name": "Obtener Voluntarios por ID",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/voluntarios/1"
+          }
+        },
+        {
+          "name": "Crear Voluntarios",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"usuario_id\": 1,\n  \"evento_id\": 1\n}"
+            },
+            "url": "{{baseUrl}}/voluntarios"
+          }
+        },
+        {
+          "name": "Actualizar Voluntarios",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"usuario_id\": 1,\n  \"evento_id\": 1\n}"
+            },
+            "url": "{{baseUrl}}/voluntarios/1"
+          }
+        },
+        {
+          "name": "Eliminar Voluntarios",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/voluntarios/1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Donaciones",
+      "item": [
+        {
+          "name": "Listar Donaciones",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/donaciones"
+          }
+        },
+        {
+          "name": "Obtener Donaciones por ID",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/donaciones/1"
+          }
+        },
+        {
+          "name": "Crear Donaciones",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"monto\": 100.5,\n  \"usuario_id\": 1,\n  \"evento_id\": 1\n}"
+            },
+            "url": "{{baseUrl}}/donaciones"
+          }
+        },
+        {
+          "name": "Actualizar Donaciones",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"monto\": 100.5,\n  \"usuario_id\": 1,\n  \"evento_id\": 1\n}"
+            },
+            "url": "{{baseUrl}}/donaciones/1"
+          }
+        },
+        {
+          "name": "Eliminar Donaciones",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/donaciones/1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Recursos",
+      "item": [
+        {
+          "name": "Listar Recursos",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/recursos"
+          }
+        },
+        {
+          "name": "Obtener Recursos por ID",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/recursos/1"
+          }
+        },
+        {
+          "name": "Crear Recursos",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Agua embotellada\",\n  \"tipo\": \"suministro\",\n  \"cantidad\": 200,\n  \"municipio_id\": 1\n}"
+            },
+            "url": "{{baseUrl}}/recursos"
+          }
+        },
+        {
+          "name": "Actualizar Recursos",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Agua embotellada\",\n  \"tipo\": \"suministro\",\n  \"cantidad\": 200,\n  \"municipio_id\": 1\n}"
+            },
+            "url": "{{baseUrl}}/recursos/1"
+          }
+        },
+        {
+          "name": "Eliminar Recursos",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/recursos/1"
+          }
+        }
+      ]
+    }
+  ]
+}
